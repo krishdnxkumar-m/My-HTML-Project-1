@@ -1,0 +1,2 @@
+# My-HTML-Project
+A beginner-friendly website project developed using HTML and CSS. This project includes different sections such as Coding, Gaming, Index, and Music.  The main purpose of this project is to practice HTML basics, create web pages, understand website structure, and learn how to organize different sections using HTML elements.  It is a simple frontend development project created to improve HTML coding skills and gain practical experience in website development.
